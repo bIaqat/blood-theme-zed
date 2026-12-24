@@ -1,0 +1,1408 @@
+{
+  "name": "blood-theme",
+  "author": "blaqat",
+  "themes": [
+    {
+      "name": "Blood",
+      "appearance": "dark",
+      "style": {
+        "surface.background": "#0a0a0aff",
+        "background": "#0a0a0aff",
+        "elevated_surface.background": "#171717ff",
+        "text": "#e3e1ddff",
+        "text.muted": "#82817fff",
+        "text.placeholder": "#e3e1dd80",
+        "text.disabled": "#565554ff",
+        "text.accent": "#ff7a8cff",
+        "link_text.hover": "#f94352ff",
+        "icon": "#e3e1ddff",
+        "icon.muted": "#82817fff",
+        "icon.disabled": "#565554ff",
+        "icon.placeholder": "#e3e1dd80",
+        "icon.accent": "#dc1f3aff",
+        "border": "#2e2e2eff",
+        "border.variant": "#262626ff",
+        "border.focused": "#dc1f3aff",
+        "border.selected": "#dc1f3aff",
+        "border.transparent": "#2e2e2e00",
+        "border.disabled": "#2e2e2e80",
+        "error": "#ff4258ff",
+        "error.background": "#ff425840",
+        "error.border": "#ff4258ff",
+        "warning": "#d1bc8cff",
+        "warning.background": "#d1bc8c26",
+        "warning.border": "#d1bc8c59",
+        "info": "#8fa3b8ff",
+        "info.background": "#dc1f3a59",
+        "info.border": "#dc1f3aff",
+        "success": "#9fb08aff",
+        "success.background": "#9fb08a26",
+        "success.border": "#9fb08a59",
+        "hint": "#82817fff",
+        "hint.background": "#82817f26",
+        "hint.border": "#82817f59",
+        "predictive": "#82817fff",
+        "predictive.background": "#82817f26",
+        "predictive.border": "#82817f59",
+        "unreachable": "#565554ff",
+        "unreachable.background": "#56555426",
+        "unreachable.border": "#56555459",
+        "hidden": "#565554ff",
+        "hidden.background": "#56555440",
+        "hidden.border": "#56555459",
+        "created": "#9fb08aff",
+        "created.background": "#9fb08a40",
+        "created.border": "#9fb08a59",
+        "deleted": "#ff4258ff",
+        "deleted.background": "#ff425840",
+        "deleted.border": "#ff425859",
+        "modified": "#d1bc8cff",
+        "modified.background": "#d1bc8c40",
+        "modified.border": "#d1bc8c59",
+        "conflict": "#ee8972ff",
+        "conflict.background": "#ee897240",
+        "conflict.border": "#ee897259",
+        "ignored": "#565554ff",
+        "ignored.background": "#56555426",
+        "ignored.border": "#56555459",
+        "renamed": "#c5b0ceff",
+        "renamed.background": "#c5b0ce26",
+        "renamed.border": "#c5b0ce59",
+        "editor.background": "#0a0a0aff",
+        "editor.foreground": "#e3e1ddff",
+        "editor.gutter.background": "#0a0a0aff",
+        "editor.line_number": "#565554ff",
+        "editor.active_line_number": "#e3e1ddff",
+        "editor.hover_line_number": "#e3e1ddff",
+        "editor.active_line.background": "#141414ff",
+        "editor.highlighted_line.background": "#e3e1dd0d",
+        "editor.document_highlight.read_background": "#e3e1dd1f",
+        "editor.document_highlight.write_background": "#e3e1dd33",
+        "editor.document_highlight.bracket_background": "#dc1f3a33",
+        "editor.indent_guide": "#e3e1dd1a",
+        "editor.indent_guide_active": "#e3e1dd40",
+        "editor.wrap_guide": "#e3e1dd1f",
+        "editor.active_wrap_guide": "#e3e1dd1f",
+        "editor.invisible": "#e3e1dd33",
+        "editor.code_lens.foreground": "#82817fff",
+        "editor.subheader.background": "#121212ff",
+        "search.match_background": "#d1bc8c59",
+        "search.active_match_background": "#d1bc8c99",
+        "version_control.added": "#9fb08aff",
+        "version_control.modified": "#d1bc8cff",
+        "version_control.deleted": "#ff4258ff",
+        "version_control.renamed": "#c5b0ceff",
+        "version_control.conflict": "#ee8972ff",
+        "version_control.ignored": "#565554ff",
+        "editor.diff_hunk.added.background": "#9fb08a29",
+        "editor.diff_hunk.added.hollow_background": "#9fb08a0f",
+        "editor.diff_hunk.added.hollow_border": "#9fb08a5c",
+        "version_control.word_added": "#9fb08a4d",
+        "editor.diff_hunk.deleted.background": "#ff425829",
+        "editor.diff_hunk.deleted.hollow_background": "#ff42580f",
+        "editor.diff_hunk.deleted.hollow_border": "#ff42585c",
+        "version_control.word_deleted": "#ff42584d",
+        "version_control.conflict_marker.ours": "#9fb08a33",
+        "version_control.conflict_marker.theirs": "#8fa3b833",
+        "terminal.background": "#0a0a0aff",
+        "terminal.foreground": "#e3e1ddff",
+        "terminal.bright_foreground": "#f4f2edff",
+        "terminal.dim_foreground": "#b3b1adff",
+        "terminal.ansi.background": "#0a0a0aff",
+        "terminal.ansi.black": "#242423ff",
+        "terminal.ansi.bright_black": "#7a7977ff",
+        "terminal.ansi.dim_black": "#090909ff",
+        "terminal.ansi.red": "#dc1f3aff",
+        "terminal.ansi.bright_red": "#ff4e59ff",
+        "terminal.ansi.dim_red": "#a50024ff",
+        "terminal.ansi.green": "#9fb08aff",
+        "terminal.ansi.bright_green": "#bed0a9ff",
+        "terminal.ansi.dim_green": "#7b8b66ff",
+        "terminal.ansi.yellow": "#d1bc8cff",
+        "terminal.ansi.bright_yellow": "#f2dcabff",
+        "terminal.ansi.dim_yellow": "#ab9668ff",
+        "terminal.ansi.blue": "#8fa3b8ff",
+        "terminal.ansi.bright_blue": "#aec3d8ff",
+        "terminal.ansi.dim_blue": "#6b7f93ff",
+        "terminal.ansi.magenta": "#ff93aeff",
+        "terminal.ansi.bright_magenta": "#ffc8d3ff",
+        "terminal.ansi.dim_magenta": "#d56e89ff",
+        "terminal.ansi.cyan": "#c5b0ceff",
+        "terminal.ansi.bright_cyan": "#e6d0efff",
+        "terminal.ansi.dim_cyan": "#9f8ba8ff",
+        "terminal.ansi.white": "#c5c3c0ff",
+        "terminal.ansi.bright_white": "#e5e4e0ff",
+        "terminal.ansi.dim_white": "#9f9e9aff",
+        "scrollbar.thumb.background": "#e3e1dd40",
+        "scrollbar.thumb.hover_background": "#e3e1dd66",
+        "scrollbar.thumb.active_background": "#e3e1dd66",
+        "scrollbar.track.border": "#e3e1dd4d",
+        "minimap.thumb.background": "#e3e1dd80",
+        "minimap.thumb.hover_background": "#e3e1dd80",
+        "minimap.thumb.active_background": "#e3e1dd80",
+        "element.background": "#222222ff",
+        "element.hover": "#2c2c2bff",
+        "element.active": "#363535ff",
+        "element.selected": "#dc1f3a33",
+        "element.disabled": "#222222ff",
+        "element.selection_background": "#dc1f3a40",
+        "ghost_element.background": "#0a0a0a00",
+        "ghost_element.hover": "#2b2b2bff",
+        "ghost_element.active": "#dc1f3a33",
+        "ghost_element.selected": "#dc1f3a33",
+        "ghost_element.disabled": "#0a0a0a00",
+        "drop_target.background": "#dc1f3a40",
+        "drop_target.border": "#dc1f3aff",
+        "panel.indent_guide": "#e3e1dd33",
+        "panel.indent_guide_hover": "#ffffff33",
+        "panel.indent_guide_active": "#ffffff33",
+        "tab_bar.background": "#121212ff",
+        "tab.active_background": "#0a0a0aff",
+        "tab.inactive_background": "#121212ff",
+        "toolbar.background": "#0a0a0aff",
+        "pane_group.border": "#2e2e2eff",
+        "title_bar.background": "#0a0a0aff",
+        "title_bar.inactive_background": "#0a0a0a99",
+        "panel.background": "#0a0a0aff",
+        "panel.focused_border": "#dc1f3aff",
+        "panel.overlay_background": "#0a0a0aff",
+        "panel.overlay_hover": "#0a0a0aff",
+        "status_bar.background": "#0a0a0aff",
+        "debugger.accent": "#ff4258ff",
+        "editor.debugger_active_line.background": "#d1bc8c33",
+        "vim.normal.background": "#8fa3b8ff",
+        "vim.normal.foreground": "#0a0a0aff",
+        "vim.insert.background": "#9fb08aff",
+        "vim.insert.foreground": "#0a0a0aff",
+        "vim.replace.background": "#dc1f3aff",
+        "vim.replace.foreground": "#0a0a0aff",
+        "vim.visual.background": "#ff93aeff",
+        "vim.visual.foreground": "#0a0a0aff",
+        "vim.visual_line.background": "#ff93aeff",
+        "vim.visual_line.foreground": "#0a0a0aff",
+        "vim.visual_block.background": "#ff93aeff",
+        "vim.visual_block.foreground": "#0a0a0aff",
+        "vim.helix_normal.background": "#8fa3b8ff",
+        "vim.helix_normal.foreground": "#0a0a0aff",
+        "vim.helix_select.background": "#ff93aeff",
+        "vim.helix_select.foreground": "#0a0a0aff",
+        "vim.yank.background": "#e3e1dd0d",
+        "vim.helix_jump_label.foreground": "#d1bc8cff",
+        "accents": [
+          "#d1bc8cff",
+          "#ff93aeff",
+          "#8fa3b8ff",
+          "#9fb08aff",
+          "#c5b0ceff",
+          "#dc1f3aff"
+        ],
+        "players": [
+          {
+            "cursor": "#e3e1ddff",
+            "background": "#e3e1ddff",
+            "selection": "#dc1f3aff"
+          },
+          {
+            "cursor": "#9fb08aff",
+            "background": "#9fb08aff",
+            "selection": "#9fb08a40"
+          },
+          {
+            "cursor": "#ff93aeff",
+            "background": "#ff93aeff",
+            "selection": "#ff93ae40"
+          },
+          {
+            "cursor": "#d1bc8cff",
+            "background": "#d1bc8cff",
+            "selection": "#d1bc8c40"
+          },
+          {
+            "cursor": "#c5b0ceff",
+            "background": "#c5b0ceff",
+            "selection": "#c5b0ce40"
+          },
+          {
+            "cursor": "#dc1f3aff",
+            "background": "#dc1f3aff",
+            "selection": "#dc1f3a40"
+          },
+          {
+            "cursor": "#8fa3b8ff",
+            "background": "#8fa3b8ff",
+            "selection": "#8fa3b840"
+          },
+          {
+            "cursor": "#d1bc8cff",
+            "background": "#d1bc8cff",
+            "selection": "#d1bc8c40"
+          }
+        ],
+        "syntax": {
+          "attribute": {
+            "color": "#ffffffff"
+          },
+          "attribute.builtin": {
+            "color": "#ffffffff"
+          },
+          "attribute.function": {
+            "color": "#ffffffff"
+          },
+          "attribute.jsx": {
+            "color": "#ffffffff"
+          },
+          "attribute.special": {
+            "color": "#ffffffff"
+          },
+          "comment": {
+            "color": "#686868ff",
+            "font_style": "italic"
+          },
+          "comment.doc": {
+            "color": "#aaaaaaff",
+            "font_style": "italic"
+          },
+          "comment.documentation": {
+            "color": "#aaaaaaff",
+            "font_style": "italic"
+          },
+          "keyword.jsdoc": {
+            "color": "#a8a195ff",
+            "font_style": "italic"
+          },
+          "type.jsdoc": {
+            "color": "#aaaaaaff",
+            "font_style": "italic"
+          },
+          "variable.jsdoc": {
+            "color": "#aaaaaaff",
+            "font_style": "italic"
+          },
+          "comment.error": {
+            "color": "#ff4258ff",
+            "font_style": "italic"
+          },
+          "comment.hint": {
+            "color": "#686868ff",
+            "font_style": "italic"
+          },
+          "comment.info": {
+            "color": "#686868ff",
+            "font_style": "italic"
+          },
+          "comment.note": {
+            "color": "#686868ff",
+            "font_style": "italic"
+          },
+          "comment.todo": {
+            "color": "#f4475fff",
+            "font_style": "italic"
+          },
+          "comment.unused": {
+            "color": "#686868ff",
+            "font_style": "italic"
+          },
+          "comment.warn": {
+            "color": "#686868ff",
+            "font_style": "italic"
+          },
+          "comment.warning": {
+            "color": "#d1bc8cff",
+            "font_style": "italic"
+          },
+          "constant": {
+            "color": "#d1bc8cff"
+          },
+          "boolean": {
+            "color": "#dc1f3aff"
+          },
+          "constant.builtin": {
+            "color": "#dc1f3aff"
+          },
+          "type.enum.member": {
+            "color": "#a8a195ff"
+          },
+          "variant": {
+            "color": "#a8a195ff"
+          },
+          "constant.macro": {
+            "color": "#ffffffff"
+          },
+          "symbol": {
+            "color": "#d1bc8cff"
+          },
+          "constructor": {
+            "color": "#a8a195ff"
+          },
+          "embedded": {
+            "color": "#e3e1ddff"
+          },
+          "function": {
+            "color": "#ffffffff"
+          },
+          "function.builtin": {
+            "color": "#ffffffff"
+          },
+          "function.call": {
+            "color": "#ffffffff"
+          },
+          "function.decorator": {
+            "color": "#ffffffff"
+          },
+          "function.decorator.call": {
+            "color": "#ffffffff"
+          },
+          "function.definition": {
+            "color": "#ffffffff"
+          },
+          "function.kwargs": {
+            "color": "#ffffffff"
+          },
+          "function.macro": {
+            "color": "#ffffffff"
+          },
+          "function.method": {
+            "color": "#ffffffff"
+          },
+          "function.method.builtin": {
+            "color": "#ffffffff"
+          },
+          "function.method.call": {
+            "color": "#ffffffff"
+          },
+          "function.method.constructor": {
+            "color": "#ffffffff"
+          },
+          "function.method.definition": {
+            "color": "#ffffffff"
+          },
+          "function.special": {
+            "color": "#ffffffff"
+          },
+          "function.special.definition": {
+            "color": "#ffffffff"
+          },
+          "hint": {
+            "color": "#aaaaaaff"
+          },
+          "keyword": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.conditional": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.conditional.ternary": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.control": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.control.conditional": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.control.repeat": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.control.return": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.coroutine": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.debug": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.declaration": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.definition": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.directive": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.directive.define": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.exception": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.export": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.function": {
+            "color": "#dc1f3aff"
+          },
+          "include": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.import": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.modifier": {
+            "color": "#dc1f3aff"
+          },
+          "modifier": {
+            "color": "#dc1f3aff"
+          },
+          "storageclass": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.operator": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.operator.regex": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.preproc": {
+            "color": "#dc1f3aff"
+          },
+          "preproc": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.repeat": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.return": {
+            "color": "#dc1f3aff"
+          },
+          "keyword.type": {
+            "color": "#dc1f3aff"
+          },
+          "label": {
+            "color": "#a8a195ff"
+          },
+          "label.regex": {
+            "color": "#a8a195ff"
+          },
+          "emphasis.strong": {
+            "color": "#ffffffff",
+            "font_weight": 700
+          },
+          "text.literal": {
+            "color": "#d1bc8cff"
+          },
+          "title": {
+            "color": "#dc1f3aff",
+            "font_weight": 700
+          },
+          "markup.heading": {
+            "color": "#dc1f3aff",
+            "font_weight": 700
+          },
+          "emphasis": {
+            "color": "#e3e1ddff",
+            "font_style": "italic"
+          },
+          "link_text": {
+            "color": "#ffffffff"
+          },
+          "link_uri": {
+            "color": "#a8a195ff"
+          },
+          "markup.link.url": {
+            "color": "#a8a195ff"
+          },
+          "punctuation.list_marker": {
+            "color": "#686868ff"
+          },
+          "namespace": {
+            "color": "#e3e1ddff"
+          },
+          "module": {
+            "color": "#e3e1ddff"
+          },
+          "number": {
+            "color": "#d1bc8cff"
+          },
+          "float": {
+            "color": "#d1bc8cff"
+          },
+          "number.float": {
+            "color": "#d1bc8cff"
+          },
+          "number.quantifier.regex": {
+            "color": "#d1bc8cff"
+          },
+          "operator": {
+            "color": "#686868ff"
+          },
+          "operator.regex": {
+            "color": "#686868ff"
+          },
+          "operator.spaceship": {
+            "color": "#686868ff"
+          },
+          "predictive": {
+            "color": "#686868ff"
+          },
+          "punctuation": {
+            "color": "#686868ff"
+          },
+          "punctuation.bracket": {
+            "color": "#686868ff"
+          },
+          "punctuation.bracket.html": {
+            "color": "#686868ff"
+          },
+          "punctuation.bracket.jsx": {
+            "color": "#686868ff"
+          },
+          "punctuation.bracket.regex": {
+            "color": "#686868ff"
+          },
+          "punctuation.delimiter": {
+            "color": "#686868ff"
+          },
+          "punctuation.delimiter.html": {
+            "color": "#686868ff"
+          },
+          "punctuation.delimiter.jsx": {
+            "color": "#686868ff"
+          },
+          "punctuation.delimiter.regex": {
+            "color": "#686868ff"
+          },
+          "punctuation.markup": {
+            "color": "#686868ff"
+          },
+          "punctuation.special": {
+            "color": "#686868ff"
+          },
+          "punctuation.special.symbol": {
+            "color": "#686868ff"
+          },
+          "string": {
+            "color": "#d1bc8cff"
+          },
+          "string.doc": {
+            "color": "#d1bc8cff"
+          },
+          "string.documentation": {
+            "color": "#d1bc8cff"
+          },
+          "string.escape": {
+            "color": "#ffffffff"
+          },
+          "string.escape.regex": {
+            "color": "#ffffffff"
+          },
+          "string.regex": {
+            "color": "#d1bc8cff"
+          },
+          "string.regexp": {
+            "color": "#d1bc8cff"
+          },
+          "string.special": {
+            "color": "#d1bc8cff"
+          },
+          "string.special.path": {
+            "color": "#d1bc8cff"
+          },
+          "string.special.symbol": {
+            "color": "#d1bc8cff"
+          },
+          "string.special.url": {
+            "color": "#d1bc8cff"
+          },
+          "tag": {
+            "color": "#dc1f3aff"
+          },
+          "tag.attribute": {
+            "color": "#a8a195ff"
+          },
+          "tag.component": {
+            "color": "#dc1f3aff"
+          },
+          "tag.component.jsx": {
+            "color": "#dc1f3aff"
+          },
+          "tag.component.type.constructor": {
+            "color": "#dc1f3aff"
+          },
+          "tag.delimiter": {
+            "color": "#dc1f3aff"
+          },
+          "tag.doctype": {
+            "color": "#dc1f3aff"
+          },
+          "tag.jsx": {
+            "color": "#dc1f3aff"
+          },
+          "tag.keyword": {
+            "color": "#dc1f3aff"
+          },
+          "tag.property": {
+            "color": "#dc1f3aff"
+          },
+          "tag.punctuation.bracket": {
+            "color": "#dc1f3aff"
+          },
+          "tag.punctuation.special": {
+            "color": "#dc1f3aff"
+          },
+          "text": {
+            "color": "#e3e1ddff"
+          },
+          "text.jsx": {
+            "color": "#e3e1ddff"
+          },
+          "type": {
+            "color": "#a8a195ff"
+          },
+          "type.builtin": {
+            "color": "#a8a195ff"
+          },
+          "type.class": {
+            "color": "#a8a195ff"
+          },
+          "type.class.builtin": {
+            "color": "#a8a195ff"
+          },
+          "type.class.call": {
+            "color": "#a8a195ff"
+          },
+          "type.class.definition": {
+            "color": "#a8a195ff"
+          },
+          "type.class.inheritance": {
+            "color": "#a8a195ff"
+          },
+          "type.definition": {
+            "color": "#a8a195ff"
+          },
+          "enum": {
+            "color": "#a8a195ff"
+          },
+          "type.enum": {
+            "color": "#a8a195ff"
+          },
+          "type.enum.definition": {
+            "color": "#a8a195ff"
+          },
+          "type.event": {
+            "color": "#a8a195ff"
+          },
+          "type.interface": {
+            "color": "#a8a195ff"
+          },
+          "type.interface.definition": {
+            "color": "#a8a195ff"
+          },
+          "type.name": {
+            "color": "#a8a195ff"
+          },
+          "type.parameter": {
+            "color": "#a8a195ff"
+          },
+          "type.parameter.definition": {
+            "color": "#a8a195ff"
+          },
+          "type.qualifier": {
+            "color": "#a8a195ff"
+          },
+          "type.spec": {
+            "color": "#a8a195ff"
+          },
+          "type.struct": {
+            "color": "#a8a195ff"
+          },
+          "type.struct.definition": {
+            "color": "#a8a195ff"
+          },
+          "module.struct": {
+            "color": "#a8a195ff"
+          },
+          "type.super": {
+            "color": "#a8a195ff"
+          },
+          "type.unit": {
+            "color": "#a8a195ff"
+          },
+          "variable": {
+            "color": "#e3e1ddff"
+          },
+          "variable.builtin": {
+            "color": "#dc1f3aff"
+          },
+          "variable.member": {
+            "color": "#e3e1ddff"
+          },
+          "variable.other.member": {
+            "color": "#e3e1ddff"
+          },
+          "property.definition": {
+            "color": "#e3e1ddff"
+          },
+          "field": {
+            "color": "#e3e1ddff"
+          },
+          "property.name": {
+            "color": "#e3e1ddff"
+          },
+          "property": {
+            "color": "#e3e1ddff"
+          },
+          "property.json_key": {
+            "color": "#e3e1ddff"
+          },
+          "parameter": {
+            "color": "#e3e1ddff"
+          },
+          "variable.parameter": {
+            "color": "#e3e1ddff"
+          },
+          "variable.parameter.keyword": {
+            "color": "#e3e1ddff"
+          },
+          "variable.special": {
+            "color": "#e3e1ddff"
+          },
+          "variable.special.instance": {
+            "color": "#e3e1ddff"
+          },
+          "class": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "decorator": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "function.annotation": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "interface": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "struct": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.angle": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.arithmetic": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.attribute": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.attribute.rust": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.attributeBracket": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.bitwise": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.boolean": {
+            "color": "#dc1f3aff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.boolean.rust": {
+            "color": "#dc1f3aff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.brace": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.bracket": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.builtinAttribute": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.builtinConstant": {
+            "color": "#dc1f3aff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.builtinType": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.builtinType.rust": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.class": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.class.declaration": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.class.defaultLibrary": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.class.definition": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.clsParameter": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.colon": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.comma": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.comment": {
+            "color": "#686868ff",
+            "font_style": "italic",
+            "font_weight": 400
+          },
+          "polinka.semantic.comment.documentation": {
+            "color": "#aaaaaaff",
+            "font_style": "italic",
+            "font_weight": 400
+          },
+          "polinka.semantic.comparison": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.const": {
+            "color": "#d1bc8cff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.constParameter": {
+            "color": "#d1bc8cff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.constParameter.rust": {
+            "color": "#d1bc8cff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.decorator": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.derive": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.deriveHelper": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.dot": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.enum": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.enum.declaration": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.enum.definition": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.enum.rust": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.enumMember": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.escapeSequence": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.event": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.formatSpecifier": {
+            "color": "#d1bc8cff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.formatSpecifier.rust": {
+            "color": "#d1bc8cff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.function": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.function.declaration": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.function.defaultLibrary": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.function.definition": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.function.rust": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.generic": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.generic.attribute": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.interface": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.interface.declaration": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.interface.defaultLibrary": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.interface.definition": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.interface.rust": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.invalidEscapeSequence": {
+            "color": "#ff4258ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.keyword": {
+            "color": "#dc1f3aff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.keyword.controlFlow": {
+            "color": "#dc1f3aff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.keyword.controlFlow.rust": {
+            "color": "#dc1f3aff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.keyword.rust": {
+            "color": "#dc1f3aff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.label": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.lifetime": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.lifetime.rust": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.logical": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.macro": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.macroBang": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.macroBang.rust": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.member": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.member.defaultLibrary": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.method": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.method.declaration": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.method.defaultLibrary": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.method.definition": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.method.static": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.method.rust": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.modifier": {
+            "color": "#dc1f3aff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.namespace": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.negation": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.number": {
+            "color": "#d1bc8cff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.operator": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.parameter": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.parameter.mutable": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.parenthesis": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.procMacro": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.property": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.property.defaultLibrary": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.property.defaultLibrary.readonly": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.property.readonly": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.punctuation": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.regexp": {
+            "color": "#d1bc8cff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.selfKeyword": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.selfParameter": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.selfTypeKeyword": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.semicolon": {
+            "color": "#686868ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.static": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.string": {
+            "color": "#d1bc8cff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.string.documentation": {
+            "color": "#d1bc8cff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.string.format": {
+            "color": "#d1bc8cff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.struct": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.struct.declaration": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.struct.definition": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.struct.rust": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.toolModule": {
+            "color": "#ffffffff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.type": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.type.declaration": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.type.defaultLibrary": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.type.definition": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.typeAlias": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.typeAlias.rust": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.typeParameter": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.typeParameter.declaration": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.typeParameter.definition": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.union": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.union.rust": {
+            "color": "#a8a195ff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.unresolvedReference": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.variable": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.variable.constant": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.variable.constant.defaultLibrary": {
+            "color": "#dc1f3aff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.variable.constant.rust": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.variable.defaultLibrary": {
+            "color": "#dc1f3aff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.variable.defaultLibrary.readonly": {
+            "color": "#dc1f3aff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.variable.local": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.variable.mutable": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.variable.readonly": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.variable.static": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          },
+          "polinka.semantic.variable.rust": {
+            "color": "#e3e1ddff",
+            "font_style": "normal",
+            "font_weight": 400
+          }
+        }
+      }
+    }
+  ]
+}

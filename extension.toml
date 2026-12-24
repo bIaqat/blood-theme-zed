@@ -1,0 +1,7 @@
+id = "blood-theme"
+name = "Blood Theme"
+version = "0.5.0"
+schema_version = 1
+authors = ["blaqat <blaqat.ag@gmail.com>"]
+description = "Blood theme for Zed, from the code colors of blood-lang.org"
+repository = "https://github.com/biaqat/blood-theme-zed"
