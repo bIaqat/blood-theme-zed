@@ -2,7 +2,7 @@
 Blood theme for Zed, made from the code colors of [blood-lang.org](https://blood-lang.org/)
 
 ## Preview
-<img src="assets/blood.png" width="800">
+<img src="assets/blood.png" width="546">
 
 ## Installation
 1. Copy themes/blood.json to ~/.config/zed/themes/
